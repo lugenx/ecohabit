@@ -37,6 +37,8 @@ const AdminHabitForm = ({ toggleForm, onAdd }) => {
     toggleForm();
   };
 
+  console.log(habitFormData);
+
   const onChange = (e) => {
     setHabitFormData((prevState) => ({
       ...prevState,
