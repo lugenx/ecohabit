@@ -4,6 +4,7 @@
 
 - develop understanding of 5R (reduce, reuse, repair, rot, recycle)
 - recycling instructions based on each state's local law
+- Local Waste Segregation Guide: A feature that provides simple, visual guides for waste segregation (e.g., wet, dry, hazardous) based on the rules of the user's specific city or municipality.
 - recycling locations (+1)
 - Search/MAP section showing return&earn stations
 - zero waste stores and businesses (+1)
