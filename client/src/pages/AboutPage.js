@@ -1,22 +1,70 @@
 import { Box, Container, Typography, Paper, Stack } from "@mui/material";
 const AboutPage = () => {
   return (
-    <div className="">
-      <h1>About EcoHabit</h1>
-      <p>EcoHabit is built with one simple mission — to inspire sustainable living through small, meaningful daily actions. We believe that awareness begins with habits, and habits begin with you. By tracking activities like recycling, commuting, energy use, and food choices, EcoHabit helps you visualize your environmental impact and guides you toward more eco-friendly alternatives.</p>
-      <p>
-        But you’re never alone in this journey. EcoHabit is also a community — a growing movement of people who care about the planet just as much as you do. Together, members support, motivate, and challenge each other to adopt greener habits and live more consciously.
-      </p>
-      <p>
-        Every action matters. Whether it’s sorting your waste correctly, choosing public transport, or making sustainable meal choices, your efforts contribute to a collective positive impact. With EcoHabit, you can also discover nearby recycling locations and get clear instructions on how to dispose of materials the right way.
-      </p>
-      <h3>Expected Outcome</h3>
-      <p>
-        EcoHabit aims to build a world where sustainability is simple, accessible, and rewarding. As more people join the movement, we expect to see better recycling habits, reduced carbon footprints, stronger environmental awareness, and a community-driven shift toward greener lifestyles.
+    <Box sx={{ py: 8, alignSelf: "center" }}>
+      <Container maxWidth="md">
+        
+        <Stack spacing={4}>
+          
+          <Typography 
+            variant="h3" 
+            component="h2" 
+            fontWeight={700} 
+            textAlign="center"
+          >
+            About EcoHabit
+          </Typography>
 
-Let’s make every habit count — for ourselves, for our communities, and for the planet.
-      </p>
-    </div>
+          
+          <Paper 
+            elevation={3}
+            sx={{ p: 4, borderRadius: 3 }}
+          >
+            <Stack spacing={3}>
+              
+              <Typography variant="h6" fontWeight={600}>
+                
+              </Typography>
+              <Typography variant="body1">
+                EcoHabit is built with one simple mission — to inspire sustainable
+                living through small, meaningful daily actions. By helping you
+                track habits like recycling, commuting, and food choices, it guides
+                you toward greener alternatives.
+              </Typography>
+
+              <Typography variant="h6" fontWeight={600}>
+                
+              </Typography>
+              <Typography variant="body1">
+                You’re not alone. EcoHabit connects you with a community of 
+                like-minded individuals who care about the planet. Together, we 
+                support and motivate each other to adopt eco-friendly habits.
+              </Typography>
+
+              <Typography variant="h6" fontWeight={600}>
+                
+              </Typography>
+              <Typography variant="body1">
+                Every action matters. Whether it’s recycling correctly or choosing 
+                sustainable alternatives, your efforts contribute to a collective 
+                positive impact on our planet.
+              </Typography>
+
+              <Typography variant="h6" fontWeight={600}>
+                
+              </Typography>
+              <Typography variant="body1">
+                As our community grows, EcoHabit aims to create stronger environmental 
+                awareness, reduce carbon footprints, and make sustainability simple 
+                and rewarding for everyone.
+              </Typography>
+
+            </Stack>
+          </Paper>
+
+        </Stack>
+      </Container>
+    </Box>
   );
 };
 
